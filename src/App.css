@@ -9,4 +9,15 @@ main {
   color: #333333;
   width: 500px;
   height: 500px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px;
+}
+
+.dice-container {
+  display: grid;
+  grid-template: auto / repeat(5, 1fr);
+  gap: 20px;
 }

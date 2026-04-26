@@ -1,0 +1,12 @@
+.die {
+  font-family: "Bricolage Grotesque";
+  padding: 16px;
+  width: 70px;
+  height: 70px;
+  background-color: rgb(213, 213, 213);
+  font-size: 32px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 0px #00000026;
+}
