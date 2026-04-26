@@ -9,4 +9,6 @@
   border: none;
   border-radius: 8px;
   box-shadow: 0 2px 0px #00000026;
+  cursor: pointer;
+  transition: all 250ms ease;
 }
